@@ -1,4 +1,6 @@
 # Hukus Bukus
+ THIS I S FIRST COPY OF HUKUS BUKUS
+ 
 
 A complete, responsive website for the Hukus Bukus YouTube channel, created for curious children in Kashmir. The site combines videos, educational opportunities in India, creative activities, and local discovery in a warm, illustrated design.
 
